@@ -48,3 +48,28 @@ private func metaObjectTypes() -> [AVMetadataObject.ObjectType] {
         ]
 }
 ```
+3. Create setupLiveCamera function
+
+```ruby
+func setupLiveCamera() {
+        self.view.layoutIfNeeded()
+        let captureDevice = AVCaptureDevice.default(for: AVMediaType.video)
+        videoPreviewLayer = AVCaptureVideoPreviewLayer(session: captureSession)
+        do {
+            let input = try AVCaptureDeviceInput(device: captureDevice!)
+            captureSession.addInput(input)
+            let captureMetadataOutput = AVCaptureMetadataOutput()
+            captureSession.addOutput(captureMetadataOutput)
+            captureMetadataOutput.setMetadataObjectsDelegate(self, queue: DispatchQueue.main)
+            captureMetadataOutput.metadataObjectTypes = self.metaObjectTypes()
+            videoPreviewLayer.frame = CGRect(x: 0, y: 0, width: self.imagePreview.frame.size.width, height:                   self.imagePreview.frame.size.height)
+            videoPreviewLayer.videoGravity = .resizeAspectFill
+            self.view.layer.addSublayer(videoPreviewLayer)
+            if self.captureSession.isRunning == false {
+                self.captureSession.startRunning()
+            }
+        } catch {
+            
+        }
+}
+```
