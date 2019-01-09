@@ -27,3 +27,24 @@ Thêm quyền truy cập camera cuả thiết bị bằng cách thêm đoạn co
 ```ruby
 import AVFoundation
 ```
+2. Create the metaObjectTypes function
+
+```ruby
+private func metaObjectTypes() -> [AVMetadataObject.ObjectType] {
+        return [.qr,
+                .aztec,
+                .code128,
+                .code39,
+                .code39Mod43,
+                .code93,
+                .dataMatrix,
+                .ean13,
+                .ean8,
+                .face,
+                .interleaved2of5,
+                .itf14,
+                .pdf417,
+                .upce
+        ]
+    }
+```
