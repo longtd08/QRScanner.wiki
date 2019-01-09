@@ -8,13 +8,13 @@
 
 Thêm quyền truy cập camera cuả thiết bị bằng cách thêm đoạn code sau vào file _info.plist_:
 
-`<key>NSCameraUsageDescription</key>
+`<key>NSCameraUsageDescription</key>`
 
-<string>This app will use camera</string>
+`<string>This app will use camera</string>`
 
-<key>NSPhotoLibraryUsageDescription</key>
+`<key>NSPhotoLibraryUsageDescription</key>`
 
-<string>You can select photo</string>`
+`<string>You can select photo</string>`
 
 ## Sử dụng thư viện ML Kit để quét mã từ ảnh trong thiết bị
 
