@@ -23,3 +23,5 @@ Thêm quyền truy cập camera cuả thiết bị bằng cách thêm đoạn co
 ## Sử dụng thư viện AVFoundation để quét mà từ camera của thiết bị
 
 1. import AVFoundation
+
+``` import AVFoundation ```
