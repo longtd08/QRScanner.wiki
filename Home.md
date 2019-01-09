@@ -90,3 +90,16 @@ func metadataOutput(_ output: AVCaptureMetadataOutput, didOutput metadataObjects
         
 }
 ```
+
+## Chia sẻ kết quả scan được
+
+```ruby
+@IBAction func shareClick(_ sender: Any) {
+        let shareItem = resultView.text
+        let shareContent = [ shareItem ]
+        let activityViewController = UIActivityViewController(activityItems: shareContent as [Any], applicationActivities: nil)
+        activityViewController.popoverPresentationController?.sourceView = self.view
+        self.present(activityViewController, animated: true, completion: nil)
+
+}
+```
