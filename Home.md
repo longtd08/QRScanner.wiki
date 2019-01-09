@@ -73,3 +73,20 @@ func setupLiveCamera() {
         }
 }
 ```
+4. Implement the scannerDelegate function in Scanner
+
+```ruby
+func metadataOutput(_ output: AVCaptureMetadataOutput, didOutput metadataObjects: [AVMetadataObject], from connection: AVCaptureConnection) {
+        self.stopScanQRcode()
+        if let metadataObject = metadataObjects.first{
+            guard let readableObject = metadataObject as? AVMetadataMachineReadableCodeObject else {
+                return
+            }
+            guard let stringValue = readableObject.stringValue else {
+                return
+            }
+            self.resultView.text = stringValue
+        }
+        
+}
+```
