@@ -25,9 +25,5 @@ Thêm quyền truy cập camera cuả thiết bị bằng cách thêm đoạn co
 1. import AVFoundation
 
 ```ruby
-func imagePickerControllerDidCancel(_ picker: UIImagePickerController) {
-        picker.dismiss(animated: true, completion: nil)
-        self.startScanQRcode()
-        self.resultView.text = ""
-    }
+import AVFoundation
 ```
