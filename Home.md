@@ -46,5 +46,5 @@ private func metaObjectTypes() -> [AVMetadataObject.ObjectType] {
                 .pdf417,
                 .upce
         ]
-    }
+}
 ```
