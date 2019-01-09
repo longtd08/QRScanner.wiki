@@ -20,7 +20,7 @@ Thêm quyền truy cập camera cuả thiết bị bằng cách thêm đoạn co
 
 [Sử dụng thư viện ML Kit](https://firebase.google.com/docs/ml-kit/ios/read-barcodes)
 
-## Sử dụng thư viện AVFoundation để quét mà từ camera của thiết bị
+## Sử dụng thư viện AVFoundation để quét mã từ camera của thiết bị
 
 1. import AVFoundation
 
