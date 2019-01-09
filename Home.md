@@ -9,4 +9,4 @@ Thêm quyền truy cập camera cuả thiết bị bằng cách thêm đoạn co
 <key>NSPhotoLibraryUsageDescription</key>
 <string>You can select photo</string>`
 ## Sử dụng thư viện ML Kit để quét mã từ ảnh trong thiết bị
-[Use ML Kit](https://firebase.google.com/docs/ml-kit/ios/read-barcodes)
+[Sử dụng thư viện ML Kit](https://firebase.google.com/docs/ml-kit/ios/read-barcodes)
